@@ -1,0 +1,9 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Speaker, sound wave and the same four-point accent as the companion app. -->
+    <path android:fillColor="#FFFFFFFF" android:pathData="M28,47Q28,43 32,43H40L52,33Q57,29 57,36V72Q57,79 52,75L40,65H32Q28,65 28,61Z" />
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="5.6" android:strokeLineCap="round"
+        android:pathData="M65,46Q72,54 65,62 M77,48Q80,60 71,70" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M73,24Q74,34 84,35Q74,36 73,46Q72,36 62,35Q72,34 73,24Z" />
+</vector>

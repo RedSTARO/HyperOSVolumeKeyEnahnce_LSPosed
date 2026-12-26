@@ -1,0 +1,8 @@
+# Modern Xposed module metadata (API 102).
+minApiVersion=102
+targetApiVersion=102
+# Keep the module's scope restricted to the packages in scope.list.
+staticScope=true
+# API 102: let app updates hot-reload the module into running processes
+# (only proceeds when onHotReloading() returns true).
+autoHotReload=true

@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">按键增强</string>
+    <string name="module_description">HyperOS 按键增强：长按音量键切歌，双击侧边指纹区执行快捷操作</string>
+</resources>
